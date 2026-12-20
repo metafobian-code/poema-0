@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poema = [0</title>
+<meta name="description" content="Un poema net art: un cuervo toma píxeles de un frasco y los tira, uno a uno, al fondo de la imagen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+html,body{height:100%}
+body{display:flex;align-items:center;justify-content:center;overflow:hidden}
+#marco{width:1080px;height:1350px;flex:none;display:flex;align-items:center;justify-content:center}
+#poster{flex:none;transform-origin:center}
+body{margin:0;background:#06060A}
+a{color:#C6FF3D}a:hover{color:#ffffff}
+.scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,0.025) 0 1px,transparent 1px 3px)}
+.grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(139,123,255,0.07) 1px,transparent 1px),linear-gradient(90deg,rgba(139,123,255,0.07) 1px,transparent 1px);background-size:40px 40px}
+.code{counter-reset:l}
+.code .ln{counter-increment:l;display:grid;grid-template-columns:34px 1fr;min-height:30px}
+.code .ln::before{content:counter(l,decimal-leading-zero);color:#5B5E78;font-size:11px;padding-top:8px}
+.cur{display:inline-block;width:0.55em;height:0.9em;vertical-align:-0.08em;margin-left:0.08em;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+h1{animation:glitch 4s steps(1) infinite}
+@keyframes glitch{0%{transform:none}92%{transform:translate(6px,0);clip-path:inset(20% 0 40% 0)}94%{transform:translate(-4px,0);clip-path:none}96%{transform:none}}
+@media (prefers-reduced-motion: reduce){.cur,h1{animation:none}}
+</style>
+</head>
+<body>
+<main id="marco">
+<div id="poster" style="width: 1080px; height: 1350px; box-sizing: border-box; position: relative; overflow: hidden; background: #06060A; color: #E8E6F0; font-family: 'JetBrains Mono', ui-monospace, monospace">
+  <div class="grid"></div>
+
+  <div style="position: relative; box-sizing: border-box; height: 100%; padding: 44px 52px; display: flex; flex-direction: column; gap: 26px">
+    <div style="display: flex; align-items: center; justify-content: space-between; border: 1px solid #2A2D3D; background: #0D0E15; padding: 10px 16px; font-size: 12px; letter-spacing: 0.06em; color: #8A8CA3">
+      <div style="display: flex; align-items: center; gap: 14px">
+        <div style="display: flex; gap: 6px" aria-hidden="true">
+          <div style="width: 10px; height: 10px; background: #C6FF3D"></div>
+          <div style="width: 10px; height: 10px; background: #8B7BFF"></div>
+          <div style="width: 10px; height: 10px; border: 1px solid #5B5E78; box-sizing: border-box"></div>
+        </div>
+        <span>~/noches/bloc_notas.txt</span>
+      </div>
+      <span>[ guardado: nunca ]</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <div style="font-size: 13px; letter-spacing: 0.18em; color: #8B7BFF">// TODAS LAS NOCHES · SIN PATRÓN · SIN EXCUSA</div>
+      <h1 style="margin: 0; font-family: 'JetBrains Mono', monospace; font-weight: 800; font-size: 128px; line-height: 1; letter-spacing: -0.04em; color: #C6FF3D; text-shadow: -4px 0 #FF3DCB, 4px 0 #3DE8FF">poema = <span id="corchete" style="position: relative; display: inline-block"><span id="tinta" style="display: inline-block">[</span></span></h1>
+    </div>
+    <div style="position: relative; border: 1px solid #2A2D3D; background: rgba(13,14,21,0.92); padding: 30px 30px 30px 22px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 36px; font-size: 18px; line-height: 30px">
+      <div class="code">
+        <div class="ln"><span>Todas las noches te escribo en mi <span style="color: #C6FF3D">bloc_notas</span>,</span></div>
+        <div class="ln"><span>pero me da miedo usar las palabras.</span></div>
+        <div class="ln"><span> </span></div>
+        <div class="ln"><span>A veces pienso que son un arroyo tranquilo en su superficie,</span></div>
+        <div class="ln"><span>pero torrentoso en sus profundidades.</span></div>
+        <div class="ln"><span>Me da miedo usar todas las palabras que te evocan.</span></div>
+        <div class="ln"><span>Y, sin embargo, eres mi sueño.</span></div>
+        <div class="ln"><span> </span></div>
+        <div class="ln"><span>Sigo construyendo este <span style="color: #8B7BFF">juego del lenguaje</span></span></div>
+        <div class="ln"><span>Y al mismo tiempo amo cómo vistes la libertad:</span></div>
+        <div class="ln"><span>no con un traje que te espera en el armario,</span></div>
+        <div class="ln"><span>sino cosiéndote cada mañana</span></div>
+        <div class="ln"><span>sin patrón, sin excusa,</span></div>
+        <div class="ln"><span>sabiendo que el hilo que eliges</span></div>
+        <div class="ln"><span>también te elige.</span></div>
+      </div>
+      <div class="code" style="border-left: 1px dashed #2A2D3D; padding-left: 22px">
+        <div class="ln"><span>No hay esencia detrás de tus gestos</span></div>
+        <div class="ln"><span>que te absuelva de inventarte:</span></div>
+        <div class="ln"><span>cada palabra te compromete,</span></div>
+        <div class="ln"><span>cada silencio es una decisión,</span></div>
+        <div class="ln"><span>y hasta decir "no elegí"</span></div>
+        <div class="ln"><span>sería una forma de <span style="background: #FF3DCB; color: #06060A; padding: 0 4px">mala fe</span>.</span></div>
+        <div class="ln"><span>Me asusta y me enamora</span></div>
+        <div class="ln"><span>que seas <span style="color: #C6FF3D">libre</span> así:</span></div>
+        <div class="ln"><span>condenado, sin coartada,</span></div>
+        <div class="ln"><span style="color: #C6FF3D">haciéndote al hacer.</span></div>
+        <div class="ln"><span>Y aun así, cada noche,</span></div>
+        <div class="ln"><span>te escribo.</span></div>
+      </div>
+    </div>
+    <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-grow: 1">
+      <div style="display: flex; align-items: flex-end; gap: 28px">
+        <div style="font-weight: 800; font-size: 150px; line-height: 0.9; color: #C6FF3D; text-shadow: -4px 0 #FF3DCB, 4px 0 #3DE8FF">]</div>
+        <div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 80px; line-height: 1; letter-spacing: -0.02em; color: #FFFFFF; padding-bottom: 6px">te escribo<span class="cur" style="background: #C6FF3D"></span></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 18px; color: #8A8CA3; text-align: right; padding-bottom: 10px">
+        <span>esencia: <span style="color: #FF3DCB">undefined</span></span>
+        <span>coartada: <span style="color: #FF3DCB">null</span></span>
+        <span>libertad: <span style="color: #C6FF3D">condena</span></span>
+      </div>
+    </div>
+    <div style="display: flex; justify-content: space-between; border-top: 1px solid #2A2D3D; padding-top: 12px; font-size: 11px; letter-spacing: 0.12em; color: #8A8CA3">
+      <span>EL HILO QUE ELIGES TAMBIÉN TE ELIGE</span>
+      <span>UTF-8 · ES · 00:00</span>
+    </div>
+  </div>
+
+  <svg viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-label="Un cuervo en pixel art toma píxeles de un frasco y los lanza uno a uno; caen y se acumulan al fondo de la imagen" shape-rendering="crispEdges" style="position: absolute; inset: 0; pointer-events: none"><rect x="600" y="1000" width="428" height="8" fill="#5B5E78"/><rect x="640" y="1008" width="24" height="8" fill="#5B5E78"/><rect x="624" y="1016" width="16" height="8" fill="#5B5E78"/><rect x="980" y="992" width="8" height="8" fill="#5B5E78"/><rect x="988" y="984" width="8" height="8" fill="#5B5E78"/><rect x="684" y="928" width="80" height="64" fill="#8B7BFF" opacity="0.10"/><g id="frasco"></g><g id="cuervo"><rect x="840" y="880" width="8" height="8" fill="#2C2E44"/><rect x="848" y="880" width="8" height="8" fill="#2C2E44"/><rect x="856" y="880" width="8" height="8" fill="#2C2E44"/><rect x="832" y="888" width="8" height="8" fill="#2C2E44"/><rect x="840" y="888" width="8" height="8" fill="#2C2E44"/><rect x="848" y="888" width="8" height="8" fill="#2C2E44"/><rect x="856" y="888" width="8" height="8" fill="#2C2E44"/><rect x="864" y="888" width="8" height="8" fill="#2C2E44"/><rect x="824" y="896" width="8" height="8" fill="#2C2E44"/><rect x="832" y="896" width="8" height="8" fill="#2C2E44"/><rect x="840" y="896" width="8" height="8" fill="#2C2E44"/><rect x="848" y="896" width="8" height="8" fill="#C6FF3D"/><rect x="856" y="896" width="8" height="8" fill="#2C2E44"/><rect x="864" y="896" width="8" height="8" fill="#2C2E44"/><rect x="800" y="904" width="8" height="8" fill="#8A8CA3"/><rect x="808" y="904" width="8" height="8" fill="#8A8CA3"/><rect x="816" y="904" width="8" height="8" fill="#2C2E44"/><rect x="824" y="904" width="8" height="8" fill="#2C2E44"/><rect x="832" y="904" width="8" height="8" fill="#2C2E44"/><rect x="840" y="904" width="8" height="8" fill="#2C2E44"/><rect x="848" y="904" width="8" height="8" fill="#2C2E44"/><rect x="856" y="904" width="8" height="8" fill="#2C2E44"/><rect x="864" y="904" width="8" height="8" fill="#2C2E44"/><rect x="816" y="912" width="8" height="8" fill="#8A8CA3"/><rect x="824" y="912" width="8" height="8" fill="#8A8CA3"/><rect x="832" y="912" width="8" height="8" fill="#2C2E44"/><rect x="840" y="912" width="8" height="8" fill="#2C2E44"/><rect x="848" y="912" width="8" height="8" fill="#2C2E44"/><rect x="856" y="912" width="8" height="8" fill="#2C2E44"/><rect x="864" y="912" width="8" height="8" fill="#2C2E44"/><rect x="872" y="912" width="8" height="8" fill="#2C2E44"/><rect x="840" y="920" width="8" height="8" fill="#2C2E44"/><rect x="848" y="920" width="8" height="8" fill="#2C2E44"/><rect x="856" y="920" width="8" height="8" fill="#2C2E44"/><rect x="864" y="920" width="8" height="8" fill="#2C2E44"/><rect x="872" y="920" width="8" height="8" fill="#2C2E44"/><rect x="880" y="920" width="8" height="8" fill="#2C2E44"/><rect x="888" y="920" width="8" height="8" fill="#2C2E44"/><rect x="840" y="928" width="8" height="8" fill="#2C2E44"/><rect x="848" y="928" width="8" height="8" fill="#2C2E44"/><rect x="856" y="928" width="8" height="8" fill="#2C2E44"/><rect x="864" y="928" width="8" height="8" fill="#2C2E44"/><rect x="872" y="928" width="8" height="8" fill="#8B7BFF"/><rect x="880" y="928" width="8" height="8" fill="#8B7BFF"/><rect x="888" y="928" width="8" height="8" fill="#2C2E44"/><rect x="896" y="928" width="8" height="8" fill="#2C2E44"/><rect x="904" y="928" width="8" height="8" fill="#2C2E44"/><rect x="832" y="936" width="8" height="8" fill="#2C2E44"/><rect x="840" y="936" width="8" height="8" fill="#2C2E44"/><rect x="848" y="936" width="8" height="8" fill="#2C2E44"/><rect x="856" y="936" width="8" height="8" fill="#2C2E44"/><rect x="864" y="936" width="8" height="8" fill="#8B7BFF"/><rect x="872" y="936" width="8" height="8" fill="#8B7BFF"/><rect x="880" y="936" width="8" height="8" fill="#8B7BFF"/><rect x="888" y="936" width="8" height="8" fill="#8B7BFF"/><rect x="896" y="936" width="8" height="8" fill="#2C2E44"/><rect x="904" y="936" width="8" height="8" fill="#2C2E44"/><rect x="912" y="936" width="8" height="8" fill="#2C2E44"/><rect x="832" y="944" width="8" height="8" fill="#2C2E44"/><rect x="840" y="944" width="8" height="8" fill="#2C2E44"/><rect x="848" y="944" width="8" height="8" fill="#2C2E44"/><rect x="856" y="944" width="8" height="8" fill="#8B7BFF"/><rect x="864" y="944" width="8" height="8" fill="#8B7BFF"/><rect x="872" y="944" width="8" height="8" fill="#8B7BFF"/><rect x="880" y="944" width="8" height="8" fill="#8B7BFF"/><rect x="888" y="944" width="8" height="8" fill="#8B7BFF"/><rect x="896" y="944" width="8" height="8" fill="#8B7BFF"/><rect x="904" y="944" width="8" height="8" fill="#2C2E44"/><rect x="912" y="944" width="8" height="8" fill="#2C2E44"/><rect x="920" y="944" width="8" height="8" fill="#2C2E44"/><rect x="928" y="944" width="8" height="8" fill="#2C2E44"/><rect x="840" y="952" width="8" height="8" fill="#2C2E44"/><rect x="848" y="952" width="8" height="8" fill="#2C2E44"/><rect x="856" y="952" width="8" height="8" fill="#2C2E44"/><rect x="864" y="952" width="8" height="8" fill="#8B7BFF"/><rect x="872" y="952" width="8" height="8" fill="#8B7BFF"/><rect x="880" y="952" width="8" height="8" fill="#8B7BFF"/><rect x="888" y="952" width="8" height="8" fill="#8B7BFF"/><rect x="896" y="952" width="8" height="8" fill="#8B7BFF"/><rect x="904" y="952" width="8" height="8" fill="#8B7BFF"/><rect x="912" y="952" width="8" height="8" fill="#2C2E44"/><rect x="920" y="952" width="8" height="8" fill="#2C2E44"/><rect x="928" y="952" width="8" height="8" fill="#2C2E44"/><rect x="936" y="952" width="8" height="8" fill="#2C2E44"/><rect x="944" y="952" width="8" height="8" fill="#2C2E44"/><rect x="840" y="960" width="8" height="8" fill="#2C2E44"/><rect x="848" y="960" width="8" height="8" fill="#2C2E44"/><rect x="856" y="960" width="8" height="8" fill="#2C2E44"/><rect x="864" y="960" width="8" height="8" fill="#2C2E44"/><rect x="872" y="960" width="8" height="8" fill="#2C2E44"/><rect x="880" y="960" width="8" height="8" fill="#2C2E44"/><rect x="888" y="960" width="8" height="8" fill="#2C2E44"/><rect x="896" y="960" width="8" height="8" fill="#2C2E44"/><rect x="904" y="960" width="8" height="8" fill="#2C2E44"/><rect x="912" y="960" width="8" height="8" fill="#2C2E44"/><rect x="920" y="960" width="8" height="8" fill="#2C2E44"/><rect x="928" y="960" width="8" height="8" fill="#2C2E44"/><rect x="936" y="960" width="8" height="8" fill="#2C2E44"/><rect x="944" y="960" width="8" height="8" fill="#2C2E44"/><rect x="952" y="960" width="8" height="8" fill="#2C2E44"/><rect x="960" y="960" width="8" height="8" fill="#2C2E44"/><rect x="848" y="968" width="8" height="8" fill="#2C2E44"/><rect x="856" y="968" width="8" height="8" fill="#2C2E44"/><rect x="864" y="968" width="8" height="8" fill="#2C2E44"/><rect x="872" y="968" width="8" height="8" fill="#2C2E44"/><rect x="880" y="968" width="8" height="8" fill="#2C2E44"/><rect x="888" y="968" width="8" height="8" fill="#2C2E44"/><rect x="896" y="968" width="8" height="8" fill="#2C2E44"/><rect x="904" y="968" width="8" height="8" fill="#2C2E44"/><rect x="912" y="968" width="8" height="8" fill="#2C2E44"/><rect x="920" y="968" width="8" height="8" fill="#2C2E44"/><rect x="928" y="968" width="8" height="8" fill="#2C2E44"/><rect x="936" y="968" width="8" height="8" fill="#2C2E44"/><rect x="944" y="968" width="8" height="8" fill="#2C2E44"/><rect x="952" y="968" width="8" height="8" fill="#2C2E44"/><rect x="960" y="968" width="8" height="8" fill="#2C2E44"/><rect x="968" y="968" width="8" height="8" fill="#2C2E44"/><rect x="856" y="976" width="8" height="8" fill="#2C2E44"/><rect x="864" y="976" width="8" height="8" fill="#2C2E44"/><rect x="872" y="976" width="8" height="8" fill="#2C2E44"/><rect x="880" y="976" width="8" height="8" fill="#2C2E44"/><rect x="888" y="976" width="8" height="8" fill="#2C2E44"/><rect x="896" y="976" width="8" height="8" fill="#2C2E44"/><rect x="904" y="976" width="8" height="8" fill="#2C2E44"/><rect x="952" y="976" width="8" height="8" fill="#2C2E44"/><rect x="960" y="976" width="8" height="8" fill="#2C2E44"/><rect x="968" y="976" width="8" height="8" fill="#2C2E44"/><rect x="976" y="976" width="8" height="8" fill="#2C2E44"/><rect x="864" y="984" width="8" height="8" fill="#2C2E44"/><rect x="872" y="984" width="8" height="8" fill="#2C2E44"/><rect x="880" y="984" width="8" height="8" fill="#2C2E44"/><rect x="888" y="984" width="8" height="8" fill="#2C2E44"/><rect x="896" y="984" width="8" height="8" fill="#2C2E44"/><rect x="976" y="984" width="8" height="8" fill="#2C2E44"/><rect x="984" y="984" width="8" height="8" fill="#2C2E44"/><rect x="864" y="992" width="8" height="8" fill="#8A8CA3"/><rect x="888" y="992" width="8" height="8" fill="#8A8CA3"/></g><rect x="668" y="912" width="112" height="8" fill="#8A8CA3"/><rect x="676" y="920" width="8" height="72" fill="#8A8CA3"/><rect x="764" y="920" width="8" height="72" fill="#8A8CA3"/><rect x="676" y="992" width="96" height="8" fill="#8A8CA3"/><rect x="690" y="932" width="4" height="20" fill="#E8E6F0" opacity="0.35"/><g id="pico"></g><g id="vuelo"></g><g id="monton"></g></svg>
+  <svg id="mano" width="72" height="60" viewBox="0 0 72 60" aria-hidden="true" shape-rendering="crispEdges" style="position: absolute; left: 0; top: -400px; overflow: visible; pointer-events: none"><rect x="40" y="-1600" width="4" height="1600" fill="#5B5E78"/><rect x="44" y="-1600" width="8" height="1600" fill="#8A8CA3"/><rect x="52" y="-1600" width="4" height="1600" fill="#5B5E78"/><rect x="38" y="-56" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-54" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-112" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-110" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-168" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-166" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-224" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-222" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-280" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-278" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-336" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-334" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-392" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-390" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-448" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-446" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-504" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-502" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-560" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-558" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-616" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-614" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-672" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-670" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-728" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-726" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-784" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-782" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-840" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-838" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-896" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-894" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-952" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-950" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1008" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1006" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1064" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1062" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1120" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1118" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1176" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1174" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1232" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1230" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1288" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1286" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1344" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1342" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1400" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1398" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1456" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1454" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1512" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1510" width="4" height="4" fill="#C6FF3D"/><rect x="38" y="-1568" width="20" height="8" fill="#5B5E78"/><rect x="46" y="-1566" width="4" height="4" fill="#C6FF3D"/><rect x="40" y="0" width="4" height="4" fill="#5B5E78"/><rect x="44" y="0" width="4" height="4" fill="#8A8CA3"/><rect x="48" y="0" width="4" height="4" fill="#8A8CA3"/><rect x="52" y="0" width="4" height="4" fill="#5B5E78"/><rect x="40" y="4" width="4" height="4" fill="#5B5E78"/><rect x="44" y="4" width="4" height="4" fill="#8A8CA3"/><rect x="48" y="4" width="4" height="4" fill="#8A8CA3"/><rect x="52" y="4" width="4" height="4" fill="#5B5E78"/><rect x="36" y="8" width="4" height="4" fill="#5B5E78"/><rect x="40" y="8" width="4" height="4" fill="#5B5E78"/><rect x="44" y="8" width="4" height="4" fill="#C6FF3D"/><rect x="48" y="8" width="4" height="4" fill="#C6FF3D"/><rect x="52" y="8" width="4" height="4" fill="#5B5E78"/><rect x="56" y="8" width="4" height="4" fill="#5B5E78"/><rect x="32" y="12" width="4" height="4" fill="#5B5E78"/><rect x="36" y="12" width="4" height="4" fill="#8A8CA3"/><rect x="40" y="12" width="4" height="4" fill="#8A8CA3"/><rect x="44" y="12" width="4" height="4" fill="#8A8CA3"/><rect x="48" y="12" width="4" height="4" fill="#8A8CA3"/><rect x="52" y="12" width="4" height="4" fill="#8A8CA3"/><rect x="56" y="12" width="4" height="4" fill="#8A8CA3"/><rect x="60" y="12" width="4" height="4" fill="#5B5E78"/><rect x="28" y="16" width="4" height="4" fill="#5B5E78"/><rect x="32" y="16" width="4" height="4" fill="#8A8CA3"/><rect x="36" y="16" width="4" height="4" fill="#8A8CA3"/><rect x="40" y="16" width="4" height="4" fill="#8A8CA3"/><rect x="44" y="16" width="4" height="4" fill="#8A8CA3"/><rect x="48" y="16" width="4" height="4" fill="#8A8CA3"/><rect x="52" y="16" width="4" height="4" fill="#8A8CA3"/><rect x="56" y="16" width="4" height="4" fill="#8A8CA3"/><rect x="60" y="16" width="4" height="4" fill="#5B5E78"/><rect x="24" y="20" width="4" height="4" fill="#5B5E78"/><rect x="28" y="20" width="4" height="4" fill="#8A8CA3"/><rect x="32" y="20" width="4" height="4" fill="#5B5E78"/><rect x="36" y="20" width="4" height="4" fill="#8A8CA3"/><rect x="40" y="20" width="4" height="4" fill="#8A8CA3"/><rect x="44" y="20" width="4" height="4" fill="#8A8CA3"/><rect x="48" y="20" width="4" height="4" fill="#8A8CA3"/><rect x="52" y="20" width="4" height="4" fill="#8A8CA3"/><rect x="56" y="20" width="4" height="4" fill="#5B5E78"/><rect x="20" y="24" width="4" height="4" fill="#5B5E78"/><rect x="24" y="24" width="4" height="4" fill="#8A8CA3"/><rect x="28" y="24" width="4" height="4" fill="#FF3DCB"/><rect x="32" y="24" width="4" height="4" fill="#5B5E78"/><rect x="36" y="24" width="4" height="4" fill="#5B5E78"/><rect x="40" y="24" width="4" height="4" fill="#8A8CA3"/><rect x="44" y="24" width="4" height="4" fill="#8A8CA3"/><rect x="48" y="24" width="4" height="4" fill="#5B5E78"/><rect x="52" y="24" width="4" height="4" fill="#5B5E78"/><rect x="16" y="28" width="4" height="4" fill="#5B5E78"/><rect x="20" y="28" width="4" height="4" fill="#8A8CA3"/><rect x="24" y="28" width="4" height="4" fill="#FF3DCB"/><rect x="28" y="28" width="4" height="4" fill="#FF3DCB"/><rect x="32" y="28" width="4" height="4" fill="#8A8CA3"/><rect x="36" y="28" width="4" height="4" fill="#5B5E78"/><rect x="40" y="28" width="4" height="4" fill="#8A8CA3"/><rect x="44" y="28" width="4" height="4" fill="#5B5E78"/><rect x="20" y="32" width="4" height="4" fill="#FF3DCB"/><rect x="24" y="32" width="4" height="4" fill="#FF3DCB"/><rect x="28" y="32" width="4" height="4" fill="#5B5E78"/><rect x="32" y="32" width="4" height="4" fill="#8A8CA3"/><rect x="36" y="32" width="4" height="4" fill="#8A8CA3"/><rect x="40" y="32" width="4" height="4" fill="#5B5E78"/><rect x="16" y="36" width="4" height="4" fill="#C9CBD9"/><rect x="20" y="36" width="4" height="4" fill="#FF3DCB"/><rect x="24" y="36" width="4" height="4" fill="#FF3DCB"/><rect x="32" y="36" width="4" height="4" fill="#5B5E78"/><rect x="36" y="36" width="4" height="4" fill="#5B5E78"/><rect x="12" y="40" width="4" height="4" fill="#C9CBD9"/><rect x="16" y="40" width="4" height="4" fill="#C9CBD9"/><rect x="8" y="44" width="4" height="4" fill="#C9CBD9"/><rect x="12" y="44" width="4" height="4" fill="#C9CBD9"/><rect x="4" y="48" width="4" height="4" fill="#C9CBD9"/><rect x="8" y="48" width="4" height="4" fill="#C9CBD9"/><rect x="0" y="52" width="4" height="4" fill="#C6FF3D"/><rect x="4" y="52" width="4" height="4" fill="#C6FF3D"/><rect x="8" y="52" width="4" height="4" fill="#C9CBD9"/><rect x="0" y="56" width="4" height="4" fill="#C6FF3D"/><rect x="4" y="56" width="4" height="4" fill="#C6FF3D"/></svg>
+  <div class="scan"></div>
+</div>
+</main>
+<script>
+// ─────────────────────────────────────────────
+//  el cuervo toma píxeles del frasco, uno a uno,
+//  y los tira al fondo de la imagen.
+//  el fondo los va acumulando.
+//  y aun así, cada noche: while (true).
+// ─────────────────────────────────────────────
+
+const ACENTO = '#C6FF3D';
+const NS = 'http://www.w3.org/2000/svg';
+const $ = (id) => document.getElementById(id);
+const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+const cuadro = () => new Promise((r) => requestAnimationFrame(r));
+const suave = (s) => s * s * (3 - 2 * s);
+const quieto = matchMedia('(prefers-reduced-motion: reduce)');
+
+const PIVOTE = { x: 876, y: 1000 };   // las patas del cuervo sobre la rama
+const PICO = { x: -72, y: -92 };      // el pico, visto desde las patas
+let angulo = 0;
+let frasco = [];
+let alturas = {};
+
+function pixel(x, y, lado) {
+  const r = document.createElementNS(NS, 'rect');
+  r.setAttribute('x', x);
+  r.setAttribute('y', y);
+  r.setAttribute('width', lado);
+  r.setAttribute('height', lado);
+  r.setAttribute('fill', ACENTO);
+  return r;
+}
+
+function llenarFrasco() {
+  $('frasco').replaceChildren();
+  frasco = [];
+  for (let fila = 0; fila < 6; fila++) {
+    for (let col = 0; col < 10; col++) {
+      const p = pixel(684 + col * 8, 944 + fila * 8, 7);
+      $('frasco').append(p);
+      frasco.push(p);
+    }
+  }
+}
+
+function vaciarFondo() {
+  $('monton').replaceChildren();
+  alturas = {};
+}
+
+function inclinar(a) {
+  angulo = a;
+  $('cuervo').setAttribute('transform', `rotate(${a} ${PIVOTE.x} ${PIVOTE.y})`);
+}
+
+function dondeEstaElPico() {
+  const r = (angulo * Math.PI) / 180;
+  const c = Math.cos(r), s = Math.sin(r);
+  return {
+    x: PIVOTE.x + PICO.x * c - PICO.y * s - 4,
+    y: PIVOTE.y + PICO.x * s + PICO.y * c - 4,
+  };
+}
+
+function dondeCae() {
+  let g = 0;
+  for (let i = 0; i < 4; i++) g += Math.random();
+  g = (g - 2) * 1.7;
+  const col = Math.max(1, Math.min(66, Math.round((540 + g * 130) / 16)));
+  const h = alturas[col] || 0;
+  alturas[col] = h + 1;
+  return { x: col * 16, y: 1350 - (h + 1) * 16 };
+}
+
+async function moverse(desde, hasta, ms, alPaso) {
+  const t0 = performance.now();
+  while (true) {
+    const s = Math.min(1, (performance.now() - t0) / ms);
+    alPaso(desde + (hasta - desde) * suave(s));
+    if (s >= 1) break;
+    await cuadro();
+  }
+}
+
+async function picotear() {
+  await moverse(0, -28, 180, inclinar);
+  frasco.shift().remove();
+  const p = pixel(0, 0, 7);
+  $('pico').append(p);
+  await moverse(-28, 0, 150, (a) => {
+    inclinar(a);
+    const b = dondeEstaElPico();
+    p.setAttribute('x', b.x);
+    p.setAttribute('y', b.y);
+  });
+  return p;
+}
+
+async function lanzar(p) {
+  const desde = dondeEstaElPico();
+  const hasta = dondeCae();
+  const T = 1.2, vy = -260;
+  const g = (2 * (hasta.y - desde.y - vy * T)) / (T * T);
+  $('vuelo').append(p);
+  const t0 = performance.now();
+  while (true) {
+    const s = Math.min(1, (performance.now() - t0) / (T * 1000));
+    const t = s * T;
+    const lado = 7 + 8 * s;
+    p.setAttribute('x', desde.x + (hasta.x - desde.x) * s);
+    p.setAttribute('y', desde.y + vy * t + 0.5 * g * t * t);
+    p.setAttribute('width', lado);
+    p.setAttribute('height', lado);
+    if (s >= 1) break;
+    await cuadro();
+  }
+  p.setAttribute('x', hasta.x);
+  p.setAttribute('y', hasta.y);
+  p.setAttribute('width', 15);
+  p.setAttribute('height', 15);
+  $('monton').append(p);
+}
+
+async function glitch(ms) {
+  const t0 = performance.now();
+  while (performance.now() - t0 < ms) {
+    const dx = Math.random() < 0.5 ? 8 : -8;
+    $('monton').setAttribute('transform', `translate(${dx} 0)`);
+    $('frasco').setAttribute('transform', `translate(${-dx / 2} 0)`);
+    await espera(50);
+  }
+  $('monton').removeAttribute('transform');
+  $('frasco').removeAttribute('transform');
+}
+
+async function quedarseQuieto() {
+  while (quieto.matches) await espera(300);
+}
+
+async function cuervo() {
+  while (true) {
+    await quedarseQuieto();
+    llenarFrasco();
+    vaciarFondo();
+    while (frasco.length) {
+      await quedarseQuieto();
+      const p = await picotear();
+      lanzar(p);
+      await espera(270);
+    }
+    await espera(2500);
+    await glitch(800);
+  }
+}
+
+// la imagen se ajusta a la pantalla
+function ajustar() {
+  const k = Math.min(innerWidth / 1080, innerHeight / 1350);
+  $('poster').style.transform = `scale(${k})`;
+}
+addEventListener('resize', ajustar);
+ajustar();
+
+// con "reducir movimiento" activado, se muestra una noche a medias, quieta
+if (quieto.matches) {
+  llenarFrasco();
+  for (let i = 0; i < 30; i++) {
+    frasco.shift().remove();
+    const d = dondeCae();
+    $('monton').append(pixel(d.x, d.y, 15));
+  }
+}
+
+cuervo();
+
+// ─────────────────────────────────────────────
+//  una mini mano robótica pinta el corchete.
+//  lo borra el glitch. lo vuelve a pintar.
+// ─────────────────────────────────────────────
+
+const PUNTA = { x: 3, y: 59 };   // la punta del pincel, dentro del dibujo de la mano
+const ARRIBA = 420;               // cuánto sube la mano para esconderse tras el borde superior
+let origen = { x: 0, y: 0 };
+
+function medirCorchete() {
+  let x = 0, y = 0, el = $('tinta');
+  while (el && el !== $('poster')) { x += el.offsetLeft; y += el.offsetTop; el = el.offsetParent; }
+  origen = { x, y };
+}
+
+function ponerMano(x, y) {
+  const mano = $('mano');
+  mano.style.left = `${origen.x + x - PUNTA.x}px`;
+  mano.style.top = `${origen.y + y - PUNTA.y}px`;
+}
+
+function tinta(arriba, vertical, abajo) {
+  const t = $('tinta');
+  const w = t.offsetWidth, h = t.offsetHeight, m = 12;
+  const r = (x1, y1, x2, y2) => `M${x1} ${y1}H${x2}V${y2}H${x1}Z`;
+  const a = r(w + m - arriba * (w + 2 * m), -m, w + m, 0.32 * h);
+  const v = r(-m, -m, 0.62 * w, -m + vertical * (h + 2 * m));
+  const b = r(-m, 0.68 * h, -m + abajo * (w + 2 * m), h + m);
+  t.style.clipPath = `path('${a} ${v} ${b}')`;
+}
+
+async function borrarCorchete() {
+  const t = $('tinta');
+  const t0 = performance.now();
+  while (performance.now() - t0 < 500) {
+    t.style.transform = `translate(${Math.random() < 0.5 ? 6 : -6}px, 0)`;
+    t.style.opacity = Math.random() < 0.5 ? 1 : 0.3;
+    await espera(50);
+  }
+  t.style.transform = '';
+  t.style.opacity = 1;
+  tinta(0, 0, 0);
+}
+
+async function pintarCorchete() {
+  const t = $('tinta');
+  const w = t.offsetWidth, h = t.offsetHeight;
+  const der = 0.85 * w, izq = 0.3 * w, sup = 0.12 * h, inf = 0.9 * h;
+  medirCorchete();
+
+  // el brazo baja desde el borde superior hasta el inicio del trazo
+  await moverse(0, 1, 700, (s) => ponerMano(der, sup - ARRIBA * (1 - s)));
+  // barra de arriba, de derecha a izquierda
+  await moverse(0, 1, 500, (s) => { tinta(s, 0, 0); ponerMano(der + (izq - der) * s, sup); });
+  // la vertical, de arriba abajo
+  await moverse(0, 1, 800, (s) => { tinta(1, s, 0); ponerMano(izq, sup + (inf - sup) * s); });
+  // barra de abajo, de izquierda a derecha
+  await moverse(0, 1, 500, (s) => { tinta(1, 1, s); ponerMano(izq + (der - izq) * s, inf); });
+  t.style.clipPath = 'none';
+  // y el brazo se recoge hacia arriba
+  await moverse(0, 1, 800, (s) => ponerMano(der, inf - (ARRIBA + inf) * s));
+}
+
+async function manoRobotica() {
+  await espera(1500);
+  while (true) {
+    await quedarseQuieto();
+    await borrarCorchete();
+    await espera(300);
+    await pintarCorchete();
+    await espera(7000);
+  }
+}
+
+manoRobotica();
+</script>
+</body>
+</html>
